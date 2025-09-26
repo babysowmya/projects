@@ -15,12 +15,10 @@ The Employee Task Tracking System streamlines task assignment, monitoring, and c
 - Admins generate Excel reports to track team performance and task completion rates  
 
 *How to import / view*  
-1. Open Exports/TasksList.csv and create a SharePoint list (or manually create lists using the column names in Documentation).  
-2. View Demo/demo.mp4 for a walkthrough.  
+1. View Demo/demo.mp4 for a walkthrough.  
 
 *Files*  
 - Screenshots/ — images of task tracking forms and lists  
-- Exports/ — SharePoint list templates  
 - Demo/ — video demo of the system  
 
 *Author*  
