@@ -1,0 +1,22 @@
+Title,TeachersRequired,TeachersAssigned,TeachersNeeded,Item Type,Path
+Physics,3,1,2,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Chemistry,2,2,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Math,3,2,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Biology,2,1,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+English,2,2,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+History,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Computer,2,1,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Hindi,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Geography,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Civics,1,0,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Economics,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Art,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Physical Education,2,2,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Environmental Science,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Music,1,0,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Dance,1,0,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Sanskrit,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Psychology,1,1,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Accountancy,2,1,1,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Business Studies,2,2,0,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
+Current affaris,4,2,2,Item,sites/DR_7.0_IShip/Lists/Teachers_availability
